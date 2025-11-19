@@ -16,7 +16,8 @@ const db = new Sequelize(
         port: Number(process.env.DB_PORT),
         dialectOptions: {
             ssl: { require: true, rejectUnauthorized: false },
-        }
+        },
+        logging: false,
     }
 );
 
